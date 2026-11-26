@@ -1,0 +1,8 @@
+temperature_mean = 18.810023963451385
+temperature_scale = 5.815420364087236
+
+Normalize input on ESP32 as:
+x_norm = (x_raw - temperature_mean) / temperature_scale
+
+Denormalize output on ESP32 as:
+temperature_celsius = y_norm * temperature_scale + temperature_mean

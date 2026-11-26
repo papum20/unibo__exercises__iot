@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware='build/template_wokwi.ino.bin'
+elf='build/template_wokwi.ino.elf'

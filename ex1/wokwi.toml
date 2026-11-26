@@ -1,0 +1,4 @@
+[wokwi]
+version = 1
+firmware='build/ex1.ino.bin'
+elf='build/ex1.ino.elf'
