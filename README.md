@@ -1,4 +1,4 @@
-# unibo__projects__iot
+# unibo__exercises__iot
 Exercises for the IoT course at University of Bologna, 2025-2026.
 
 1.	UART, print test
